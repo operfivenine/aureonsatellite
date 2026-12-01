@@ -1,4 +1,12 @@
-# Aureon 0.24.5 · v420
+# Aureon 0.24.9 · v424 — Windows
+
+- Minor interface fixes, including DockFix11.
+- Fixed overlapping text in the Windows installer.
+- Built-in visual scenes can now be removed in Settings. Default is protected. Removed scenes stay removed after restart.
+
+Linux and macOS remain available as 0.24.5 · v420 Beta.
+
+## Aureon 0.24.5 · v420
 
 [← Aureon](../README.md) · [Русский](changelog-windows.ru.md)
 

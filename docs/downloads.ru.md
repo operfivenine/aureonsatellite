@@ -2,15 +2,15 @@
 
 [← Aureon](../README.ru.md) · [English](downloads.md)
 
-**Aureon 0.24.5 · v420 — Windows / Linux Beta / macOS Beta**
+**Windows — Aureon 0.24.9 · v424. Linux / macOS — Aureon 0.24.5 · v420 Beta.**
 
-[Релиз и файлы](https://github.com/operfivenine/aureonsatellite/releases/tag/v0.24.5-v420)
+[Релиз и файлы](https://github.com/operfivenine/aureonsatellite/releases/tag/v0.24.9-v424)
 
 ## Windows
 
 | Файл | Назначение |
 | --- | --- |
-| [Aureon-0.24.5-v420-Setup-x64.exe](https://github.com/operfivenine/aureonsatellite/releases/download/v0.24.5-v420/Aureon-0.24.5-v420-Setup-x64.exe) | Установщик Windows |
+| [Aureon-0.24.9-v424-Setup-x64.exe](https://github.com/operfivenine/aureonsatellite/releases/download/v0.24.9-v424/Aureon-0.24.9-v424-Setup-x64.exe) | Установщик Windows |
 
 ## Linux Beta
 
