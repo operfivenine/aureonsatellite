@@ -2,7 +2,7 @@
 
 [← Aureon](../README.ru.md) · [English](author-skill.md)
 
-## AURS Author Skill 0.7.0 · Early Beta
+## AURS Author Skill 0.7.1 · Early Beta
 
 <p align="center"><img src="../assets/readme/aurs-author.png" alt="Aureon AURS Author" width="96" height="96"></p>
 
