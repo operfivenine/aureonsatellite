@@ -6,9 +6,9 @@
 
 An additional Aureon scene, installed as a separate **.aurs** package.
 
-Package **1.0.0** · `Aureon-Aureon-Voyager-1.0.0.aurs`
+Package **2.3.0** · `Aureon-Voyager-2.3.0.aurs`
 
-**[Download .aurs](https://github.com/operfivenine/aureonsatellite/releases/download/aurs-library-v1/Aureon-Aureon-Voyager-1.0.0.aurs)**
+**[Download .aurs](https://github.com/operfivenine/aureonsatellite/releases/download/v0.24.9-v424/Aureon-Voyager-2.3.0.aurs)**
 
 ## Installation
 
